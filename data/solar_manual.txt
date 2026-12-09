@@ -1,0 +1,17 @@
+CleanPower Hybrid Solar Inverter (Model CP-5K) - Technical Manual
+
+1. Specifications:
+- Rated Output Power: 5000W (5 kW)
+- Battery Voltage: 48V Li-Ion (LiFePO4 compatible)
+- Maximum PV Input Voltage: 450V DC
+- Conversion Efficiency: 96.5%
+
+2. Error Codes & Troubleshooting:
+- Error E01 (Battery Low Voltage): Occurs when battery drops below 44V. Solution: Check solar charging input or switch to grid charging mode.
+- Error E04 (Overload Fault): Load exceeds 5000W for more than 10 seconds. Solution: Disconnect heavy appliances (AC/geyser) and restart the inverter.
+- Error E09 (Over-Temperature): Internal temperature above 65°C. Solution: Ensure 20 cm clearance around cooling fans and clean dust filters.
+
+3. Warranty & Maintenance:
+- Inverter Warranty: 5 years standard warranty.
+- Li-Ion Battery Warranty: 7 years or 4000 charge cycles (whichever is earlier).
+- Routine Maintenance: Clean air vents every 3 months and inspect DC terminals every 6 months.
